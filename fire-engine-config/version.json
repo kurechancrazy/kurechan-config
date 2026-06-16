@@ -1,4 +1,5 @@
 {
   "minVersion": "1.0.0",
-  "storeUrl": "https://apps.apple.com/jp/app/YOUR_APP_ID"
+  "storeUrlIos": "https://apps.apple.com/jp/app/YOUR_APP_ID",
+  "storeUrlAndroid": "https://play.google.com/store/apps/details?id=com.kurechan.firestationstamprally"
 }
